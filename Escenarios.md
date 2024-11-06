@@ -1,4 +1,4 @@
-|Código función|Código escenario|Escenario|Responsable|¿Implementado Kraken?|¿Implementado Cypress|
+|Código función|Código escenario|Escenario|¿Implementado Kraken?|¿Implementado Cypress?|Responsable|
 |---|---|---|---|---|---|
 |F001|E001|Crear post con solo textos|||Angie Roa|
 |F001|E002|Crear post con solo imágenes|||Angie Roa|
